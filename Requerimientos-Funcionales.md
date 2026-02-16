@@ -1,10 +1,10 @@
-# 📌 Requerimientos Funcionales
+# Requerimientos Funcionales
 
 Los requerimientos funcionales describen las funcionalidades que el sistema debe cumplir.
 
 ---
 
-## 👤 Gestión de Usuarios
+## Gestión de Usuarios
 
 **RF1.** El sistema debe permitir el registro de usuarios.  
 **RF2.** El sistema debe permitir el inicio y cierre de sesión.  
@@ -12,7 +12,7 @@ Los requerimientos funcionales describen las funcionalidades que el sistema debe
 
 ---
 
-## 🎮 Catálogo de Videojuegos
+## Catálogo de Videojuegos
 
 **RF4.** El sistema debe mostrar un catálogo de videojuegos disponibles.  
 **RF5.** El sistema debe permitir buscar videojuegos por nombre.  
@@ -21,7 +21,7 @@ Los requerimientos funcionales describen las funcionalidades que el sistema debe
 
 ---
 
-## 🛒 Carrito y Compras
+## Carrito y Compras
 
 **RF8.** El usuario debe poder agregar videojuegos al carrito.  
 **RF9.** El usuario debe poder eliminar videojuegos del carrito.  
@@ -31,7 +31,7 @@ Los requerimientos funcionales describen las funcionalidades que el sistema debe
 
 ---
 
-## 🛠 Panel Administrativo
+## Panel Administrativo
 
 **RF13.** El administrador debe poder agregar nuevos videojuegos.  
 **RF14.** El administrador debe poder editar videojuegos existentes.  
