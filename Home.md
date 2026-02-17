@@ -7,6 +7,7 @@ Bienvenido a la documentación oficial del sistema de tienda de videojuegos.
 - [Requerimientos Funcionales](Requerimientos-Funcionales)
 - [Requerimientos No Funcionales](Requerimientos-No-Funcionales)
 - [Alcances y limitaciones](Alcances-Limitaciones)
+- [UML de casos de uso](UML-casos)
 
 ---
 
