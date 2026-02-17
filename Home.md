@@ -2,8 +2,6 @@
 
 Bienvenido a la documentación oficial del sistema de tienda de videojuegos.
 
-En esta wiki se describen los requerimientos funcionales y no funcionales del sistema.
-
 ## Contenido
 
 - [Requerimientos Funcionales](Requerimientos-Funcionales)
