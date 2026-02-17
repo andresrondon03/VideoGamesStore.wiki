@@ -27,16 +27,14 @@ Los requerimientos funcionales describen las funcionalidades que el sistema debe
 **RF9.** El usuario debe poder eliminar videojuegos del carrito.  
 **RF10.** El sistema debe calcular el total de la compra.  
 **RF11.** El sistema debe permitir realizar un proceso de compra simulado (checkout).  
-**RF12.** El sistema debe generar un registro de pedido al finalizar la compra.  
 
 ---
 
 ## Panel Administrativo
 
-**RF13.** El administrador debe poder agregar nuevos videojuegos.  
-**RF14.** El administrador debe poder editar videojuegos existentes.  
-**RF15.** El administrador debe poder eliminar videojuegos.  
-**RF16.** El administrador debe poder actualizar el stock.  
-**RF17.** El administrador debe poder crear y gestionar promociones o descuentos.  
-**RF18.** El administrador debe poder visualizar la lista de pedidos.  
-**RF19.** El administrador debe poder actualizar el estado de los pedidos.
+**RF12.** El administrador debe poder agregar nuevos videojuegos.  
+**RF13.** El administrador debe poder editar videojuegos existentes.  
+**RF14.** El administrador debe poder eliminar videojuegos.  
+**RF15.** El administrador debe poder actualizar el stock.  
+**RF16.** El administrador debe poder crear y gestionar promociones o descuentos.  
+**RF17.** El administrador debe poder visualizar la lista de pedidos.  
