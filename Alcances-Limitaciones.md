@@ -1,4 +1,4 @@
-# Alcances 
+#Alcances 
 
 **A1.** Catalogo de videojuegos con búsqueda y filtros básicos. 
 
@@ -19,7 +19,7 @@
 **A7.** Uso de control de versiones y organización del trabajo. 
 
 
-# Limitaciones 
+#Limitaciones 
 
 **L1.** El tiempo (10 semanas) y el tamaño del equipo limitan la complejidad del sistema. 
 
