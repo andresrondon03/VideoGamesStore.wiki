@@ -4,15 +4,15 @@
 
 ##A2. Pagina d detalle de cada juego (descripción, precio, stock).   
 
-**A3.** Sistema de usuarios con inicio de sesión y roles (usuario/administrador).   
+##A3. Sistema de usuarios con inicio de sesión y roles (usuario/administrador).   
 
-**A4.** Carrito de compras y proceso de compra simulado.   
+##A4. Carrito de compras y proceso de compra simulado.   
 
-**A5.** Panel de administración para:   
+##A5. Panel de administración para:   
 
-   ***A5.1*** - Agregar, editar y eliminar videojuegos.   
+###A5.1 - Agregar, editar y eliminar videojuegos.   
 
-   ***A5.2*** - Gestionar stock disponible.   
+###A5.2 - Gestionar stock disponible.   
 
    ***A5.3*** - Crear promociones o descuentos.   
 
