@@ -1,8 +1,8 @@
-## Alcances
+# Alcances
 
-**A1.** Catalogo de videojuegos con búsqueda y filtros básicos.  
+##A1. Catalogo de videojuegos con búsqueda y filtros básicos.  
 
-**A2.** Pagina d detalle de cada juego (descripción, precio, stock).   
+##A2. Pagina d detalle de cada juego (descripción, precio, stock).   
 
 **A3.** Sistema de usuarios con inicio de sesión y roles (usuario/administrador).   
 
