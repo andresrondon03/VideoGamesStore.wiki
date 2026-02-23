@@ -1,4 +1,4 @@
-## Alcances 
+Alcances 
 **A1.** Catalogo de videojuegos con búsqueda y filtros básicos. 
 **A2.** Pagina d detalle de cada juego (descripción, precio, stock). 
 **A3.** Sistema de usuarios con inicio de sesión y roles (usuario/administrador). 
@@ -11,7 +11,8 @@
 **A6.** Interfaz web responsive y fácil de usar. 
 **A7.** Uso de control de versiones y organización del trabajo. 
 
-## Limitaciones 
+
+Limitaciones 
 **L1.** El tiempo (10 semanas) y el tamaño del equipo limitan la complejidad del sistema. 
 **L2.** No se implementara pasarela de pagos real (solo simulación). 
 **L3.** La seguridad será básica, adecuada para un proyecto académico. 
