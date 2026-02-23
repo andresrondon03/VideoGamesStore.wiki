@@ -9,10 +9,10 @@
 **A4.** Carrito de compras y proceso de compra simulado. 
 
 **A5.** Panel de administración para: 
-***A5.1*** - Agregar, editar y eliminar videojuegos. 
-***A5.2*** - Gestionar stock disponible. 
-***A5.3*** - Crear promociones o descuentos. 
-***A5.4*** - Ver pedidos realizados.
+ - ***A5.1*** - Agregar, editar y eliminar videojuegos. 
+ - ***A5.2*** - Gestionar stock disponible. 
+ - ***A5.3*** - Crear promociones o descuentos. 
+ - ***A5.4*** - Ver pedidos realizados.
  
 **A6.** Interfaz web responsive y fácil de usar. 
 
