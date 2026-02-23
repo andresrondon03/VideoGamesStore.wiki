@@ -9,8 +9,6 @@ Bienvenido a la documentación oficial del sistema de tienda de videojuegos.
 - [Alcances y limitaciones](Alcances-Limitaciones)
 - [UML de casos de uso](UML-casos)
 
-
---- Pagina para el pastuso "Monkeytype"
 ---
 
 ## Descripción General
