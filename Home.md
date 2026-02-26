@@ -9,8 +9,10 @@ Bienvenido a la documentación oficial del sistema de tienda de videojuegos.
 - [Requerimientos Funcionales](Requerimientos-Funcionales)
 - [Requerimientos No Funcionales](Requerimientos-No-Funcionales)
 - [Alcances y limitaciones](Alcances-Limitaciones)
-- [UML de casos de uso](UML-casos)
 - [Metodología de desarrollo ágil](Metodología)
+- [UML - Diagrama de casos de uso](UML-casos)
+- [UML - Diagrama de secuencia](UML-Secuencia)
+- [UML - Diagrama de clases](UML-Clases)
 
 ---
 
