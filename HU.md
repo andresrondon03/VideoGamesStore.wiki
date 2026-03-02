@@ -1,6 +1,6 @@
 | HU | Nombre | Descripción | Prioridad |
 | :--- | :--- | :--- | :--- |
-| 01 | Como usuario, quiero visualizar el catálogo completo de productos tecnológicos para conocer los artículos disponibles en la tienda. | Alta |
+| 01 | Visualizar catálogo | Como usuario, quiero visualizar el catálogo completo de productos tecnológicos para conocer los artículos disponibles en la tienda. | Alta |
 | 02 | Filtrar productos por categoría | Como usuario, quiero filtrar productos por categoría (videojuegos, consolas, componentes PC, periféricos) para encontrar más fácilmente lo que necesito. | Alta |
 | 03 | Buscar producto por nombre | Como usuario, quiero buscar un producto por nombre para localizarlo rápidamente dentro del catálogo. | Alta |
 | 04 | Ver detalle de producto | Como usuario, quiero ver la información detallada de un producto (nombre, descripción, precio, disponibilidad y promoción) para tomar una decisión informada. | Alta |
