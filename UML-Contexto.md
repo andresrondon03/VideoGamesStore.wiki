@@ -1,1 +1,1 @@
-<img width="601" height="481" alt="Diagrama_Contexto drawio" src="https://github.com/user-attachments/assets/7dd995c6-5cf5-4840-84d1-2f0f128b2e4f" />
+<img width="627" height="500" alt="image" src="https://github.com/user-attachments/assets/fa89d225-84df-4b5c-9333-0863ae731984" />
