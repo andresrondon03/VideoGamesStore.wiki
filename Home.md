@@ -5,7 +5,6 @@ Bienvenido a la documentación oficial del sistema de tienda de videojuegos.
 ## Contenido
 
 - [Preguntas entrevista al dueño del producto](Preguntas)
-- [Prototipo](Prototipo)
 - [Requerimientos Funcionales](Requerimientos-Funcionales)
 - [Requerimientos No Funcionales](Requerimientos-No-Funcionales)
 - [Alcances y limitaciones](Alcances-Limitaciones)
