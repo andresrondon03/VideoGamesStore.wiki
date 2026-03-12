@@ -12,7 +12,6 @@ Bienvenido a la documentación oficial del sistema de tienda de videojuegos.
 - [Metodología de desarrollo ágil](Metodología)
 - [UML - Diagrama de casos de uso](UML-casos)
 - [UML - Diagrama de secuencia](UML-Secuencia)
-- [UML - Diagrama de clases](UML-Clases)
 - [UML - Diagrama de contexto](UML-Contexto)
 - [UML - Diagrama de contexto 2.0 ](UML-Contexto2.0)
 - [Historias de usuario](HU)
