@@ -1,3 +1,3 @@
 A continuación, el link de la hoja de Excel donde se encuentra explicado detallado el cronograma propuesto para las ultimas semanas y finalización del proyecto.
 
-https://udistritaleduco-my.sharepoint.com/:x:/r/personal/afrondonl_udistrital_edu_co/_layouts/15/doc2.aspx?sourcedoc=%7B9D3ABC7B-BFDE-4B2D-A12C-6F654765E52C%7D&file=DIAGRAMA%20DE%20GANTT.xlsx&action=default&mobileredirect=true&DefaultItemOpen=1&wdOrigin=APPHOME-WEB.LOGIN%2CAPPHOME-WEB.FILEBROWSER.RECENT&wdPreviousSession=3b768303-c02b-4559-a61a-1043000706f4&wdPreviousSessionSrc=AppHomeWeb&ct=1776908449669
+https://udistritaleduco-my.sharepoint.com/:x:/g/personal/afrondonl_udistrital_edu_co/IQB7vDqd3r8tS6Esb2VHZeUsAT-clYaC1OrxMzte4e2yvys?e=FPmmZU
