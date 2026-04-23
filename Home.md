@@ -12,7 +12,7 @@ Bienvenido a la documentación oficial del sistema de tienda de videojuegos.
 - [UML - Diagrama de secuencia](UML-Secuencia)
 - [UML - Diagrama de contexto](UML-Contexto)
 - [Historias de usuario](HU)
-- [Cronograma](Crono)
+- [Cronograma](Cronograma)
 
 ---
 
